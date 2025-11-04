@@ -1,4 +1,6 @@
 {
+  "homepage": "https://njaffy.github.io/telegram-bulk-adder"
+
   "name": "telegram-bulk-adder",
   "version": "1.0.0",
   "private": true,
